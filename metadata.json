@@ -1,0 +1,13 @@
+{
+  "name": "3D Ayush Video Editor",
+  "description": "A professional-grade video editing suite with AI-powered tools, real-time filters, and a multi-track timeline.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Video Editing",
+    "Real-time Filters",
+    "Multi-track Timeline"
+  ]
+}
